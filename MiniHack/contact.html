@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Registration</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <!-- Connected Navigation Header -->
+    <nav class="navbar">
+        <div class="logo">WorkWithMe</div>
+        <ul class="nav-links">
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#benefits">Benefits</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- UI Form Section -->
+    <main class="form-wrapper">
+        <div class="form-card">
+            <h2>User Registration</h2>
+            <p>Please fill out this form.</p>
+            
+            <form action="#" method="POST">
+                <!-- 1. Full Name Field -->
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="John Doe" required minlength="3">
+                </div>
+
+                <!-- 2. Email Field -->
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                </div>
+
+                <!-- 3. Phone Number Field -->
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+                </div>
+
+                <!-- 4. Date Field -->
+                <div class="form-group">
+                    <label for="date">Date Field</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <!-- 5. Dropdown Selection -->
+                <div class="form-group">
+                    <label for="selection">Dropdown Selection</label>
+                    <select id="selection" name="selection" required>
+                        <option value="" disabled selected>Select plan tier options...</option>
+                        <option value="starter">Starter Options</option>
+                        <option value="professional">Professional Options</option>
+                    </select>
+                </div>
+
+                <!-- 6. Radio Buttons -->
+                <div class="form-group">
+                    <label>Radio Buttons</label>
+                    <div class="choice-group">
+                        <label class="choice-label"><input type="radio" name="preference" value="optionA" checked> Option A</label>
+                        <label class="choice-label"><input type="radio" name="preference" value="optionB"> Option B</label>
+                    </div>
+                </div>
+
+                <!-- 7. Checkboxes -->
+                <div class="form-group">
+                    <label>Checkboxes</label>
+                    <div class="choice-group">
+                        <label class="choice-label"><input type="checkbox" name="terms" required> I accept conditions</label>
+                    </div>
+                </div>
+
+                <!-- 8. Text Area -->
+                <div class="form-group">
+                    <label for="textarea">Text Area</label>
+                    <textarea id="textarea" name="textarea" placeholder="Provide extra implementation specs here..." required></textarea>
+                </div>
+
+                <!-- 9. Submit & Reset Buttons -->
+                <div class="button-group">
+                    <button type="submit" class="btn-submit">Submit</button>
+                    <button type="reset" class="btn-reset">Reset</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 WorkWithMe Inc. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

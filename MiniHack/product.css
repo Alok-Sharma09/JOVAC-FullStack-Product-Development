@@ -1,0 +1,266 @@
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #ffffff;
+            padding: 1rem 5%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2b6cb0;
+        }
+
+        .navbar .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .navbar .nav-links a {
+            text-decoration: none;
+            color: #4a5568;
+            font-weight: 500;
+        }
+
+        .navbar .nav-links a:hover {
+            color: #2b6cb0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: #2d3748;
+            margin-bottom: 3rem;
+        }
+
+        /* Product Main Container */
+        .product-container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .product-image-container {
+            background-color: #e2e8f0;
+            border-radius: 12px;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .product-placeholder-text {
+            color: #718096;
+            font-size: 1.25rem;
+            font-weight: bold;
+        }
+
+        .product-details h1 {
+            font-size: 2.5rem;
+            color: #2d3748;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-tagline {
+            font-size: 1.1rem;
+            color: #2b6cb0;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-overview {
+            color: #4a5568;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .product-specifications {
+            margin-bottom: 2.5rem;
+        }
+
+        .product-specifications h3 {
+            color: #2d3748;
+            margin-bottom: 0.75rem;
+            font-size: 1.2rem;
+        }
+
+        .product-specifications ul {
+            list-style-type: none;
+        }
+
+        .product-specifications li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #4a5568;
+        }
+
+        .product-specifications li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2b6cb0;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: #2b6cb0;
+            color: white;
+            padding: 0.75rem 2rem;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        /* Pricing Area */
+        .pricing-section {
+            background-color: #f7fafc;
+            padding: 5rem 5%;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .price-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+
+        .price-card.featured {
+            border: 2px solid #2b6cb0;
+            transform: scale(1.03);
+        }
+
+        .price-card h3 {
+            font-size: 1.5rem;
+            color: #2d3748;
+            margin-bottom: 1rem;
+        }
+
+        .price-card .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #1a202c;
+            margin-bottom: 1.5rem;
+        }
+
+        .price-card ul {
+            list-style: none;
+            margin-bottom: 2rem;
+            color: #4a5568;
+            text-align: left;
+        }
+
+        .price-card ul li {
+            margin-bottom: 0.75rem;
+            padding-left: 1.25rem;
+            position: relative;
+        }
+
+        .price-card ul li::before {
+            content: "•";
+            color: #2b6cb0;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Testimonials layout */
+        .testimonials-section {
+            background-color: #ffffff;
+            padding: 5rem 5%;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background-color: #f7fafc;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid #2b6cb0;
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            color: #4a5568;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-card .author {
+            font-weight: bold;
+            color: #2d3748;
+        }
+
+        /* FAQ Elements */
+        .faq-section {
+            background-color: #f7fafc;
+            padding: 5rem 5%;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            margin-bottom: 1rem;
+            padding: 1.5rem;
+        }
+
+        .faq-item h4 {
+            color: #2d3748;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer {
+            background-color: #2d3748;
+            color: #fff;
+            padding: 3rem 5%;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .product-container { grid-template-columns: 1fr; }
+            .price-card.featured { transform: none; }
+        }
